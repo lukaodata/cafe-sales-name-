@@ -1,0 +1,61 @@
+Date,OrderID,Product,Units,UnitPrice,PaymentMethod,Channel
+2025-08-01,AUG-0001,Americano,2,2.50,Card,In-Store
+2025-08-01,AUG-0002,Croissant,1,2.20,Card,In-Store
+2025-08-01,AUG-0003,Latte,1,3.20,Contactless,Takeaway
+2025-08-01,AUG-0004,Sandwich,1,4.50,Cash,In-Store
+2025-08-02,AUG-0005,Tea,2,2.00,Card,In-Store
+2025-08-02,AUG-0006,Brownie,1,2.80,Cash,In-Store
+2025-08-02,AUG-0007,Cappuccino,2,3.00,Contactless,Takeaway
+2025-08-02,AUG-0008,Muffin,1,2.50,Card,In-Store
+2025-08-03,AUG-0009,Flat White,1,3.00,Card,Delivery
+2025-08-03,AUG-0010,Sandwich,2,4.50,Contactless,Delivery
+2025-08-03,AUG-0011,Americano,1,2.50,Cash,In-Store
+2025-08-03,AUG-0012,Salad,1,5.00,Card,In-Store
+2025-08-04,AUG-0013,Latte,2,3.20,Contactless,In-Store
+2025-08-04,AUG-0014,Muffin,2,2.50,Card,In-Store
+2025-08-04,AUG-0015,Tea,1,2.00,Cash,Takeaway
+2025-08-04,AUG-0016,Croissant,2,2.20,Card,In-Store
+2025-08-05,AUG-0017,Cappuccino,1,3.00,Card,In-Store
+2025-08-05,AUG-0018,Sandwich,1,4.50,Contactless,In-Store
+2025-08-05,AUG-0019,Americano,3,2.50,Cash,Takeaway
+2025-08-05,AUG-0020,Brownie,2,2.80,Card,In-Store
+2025-08-06,AUG-0021,Flat White,2,3.00,Contactless,In-Store
+2025-08-06,AUG-0022,Salad,1,5.00,Card,Delivery
+2025-08-06,AUG-0023,Latte,1,3.20,Card,In-Store
+2025-08-06,AUG-0024,Muffin,1,2.50,Cash,In-Store
+2025-08-07,AUG-0025,Tea,3,2.00,Card,In-Store
+2025-08-07,AUG-0026,Sandwich,1,4.50,Contactless,Takeaway
+2025-08-07,AUG-0027,Croissant,1,2.20,Cash,In-Store
+2025-08-07,AUG-0028,Americano,1,2.50,Card,In-Store
+2025-08-08,AUG-0029,Brownie,1,2.80,Card,Delivery
+2025-08-08,AUG-0030,Latte,2,3.20,Contactless,In-Store
+2025-08-08,AUG-0031,Flat White,1,3.00,Cash,In-Store
+2025-08-08,AUG-0032,Salad,2,5.00,Card,In-Store
+2025-08-09,AUG-0033,Americano,2,2.50,Card,Takeaway
+2025-08-09,AUG-0034,Sandwich,1,4.50,Card,In-Store
+2025-08-09,AUG-0035,Cappuccino,1,3.00,Contactless,In-Store
+2025-08-09,AUG-0036,Muffin,2,2.50,Cash,In-Store
+2025-08-10,AUG-0037,Tea,1,2.00,Card,Delivery
+2025-08-10,AUG-0038,Croissant,2,2.20,Contactless,In-Store
+2025-08-10,AUG-0039,Latte,1,3.20,Card,Takeaway
+2025-08-10,AUG-0040,Brownie,2,2.80,Cash,In-Store
+2025-08-11,AUG-0041,Flat White,2,3.00,Card,In-Store
+2025-08-11,AUG-0042,Salad,1,5.00,Contactless,Takeaway
+2025-08-11,AUG-0043,Americano,1,2.50,Card,In-Store
+2025-08-11,AUG-0044,Sandwich,2,4.50,Cash,Delivery
+2025-08-12,AUG-0045,Cappuccino,2,3.00,Card,In-Store
+2025-08-12,AUG-0046,Muffin,1,2.50,Contactless,Takeaway
+2025-08-12,AUG-0047,Tea,2,2.00,Card,In-Store
+2025-08-12,AUG-0048,Croissant,1,2.20,Cash,In-Store
+2025-08-13,AUG-0049,Latte,1,3.20,Card,Delivery
+2025-08-13,AUG-0050,Salad,2,5.00,Card,In-Store
+2025-08-13,AUG-0051,Americano,2,2.50,Contactless,In-Store
+2025-08-13,AUG-0052,Brownie,1,2.80,Cash,In-Store
+2025-08-14,AUG-0053,Flat White,1,3.00,Card,In-Store
+2025-08-14,AUG-0054,Sandwich,1,4.50,Contactless,Takeaway
+2025-08-14,AUG-0055,Cappuccino,3,3.00,Card,In-Store
+2025-08-14,AUG-0056,Muffin,1,2.50,Cash,Delivery
+2025-08-15,AUG-0057,Tea,2,2.00,Card,In-Store
+2025-08-15,AUG-0058,Croissant,2,2.20,Contactless,In-Store
+2025-08-15,AUG-0059,Latte,2,3.20,Card,In-Store
+2025-08-15,AUG-0060,Salad,1,5.00,Cash,In-Store
